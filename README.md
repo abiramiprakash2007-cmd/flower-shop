@@ -1,9 +1,6 @@
 # 🌷 Bloom & Blossom – Flower Shop 🌸
 
-\<p align="center">
-&#x20; \<em>Where every flower tells a beautiful story ♡\</em>
-\</p>
-
+Where every flower tells a beautiful story ♡
 ---
 
 ## 🌸 About the Project
